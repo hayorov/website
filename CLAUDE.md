@@ -21,7 +21,7 @@ hugo new posts/my-post.md  # Create a new blog post
 ### Configuration
 
 - `hugo.toml` — single source of config: site params, Blowfish theme settings (`colorScheme = "congo"`, `defaultAppearance = "dark"`, background homepage layout), author profile, menus, GA4 ID (`[services.googleAnalytics]`), `[markup]` block (Blowfish's required Goldmark/highlight settings — Hugo does not merge a theme's markup config, so they must live here), `[mediaTypes]`/`[outputFormats]`/`[outputs]` for the machine-readable outputs (see [LLM-friendly outputs](#llm-friendly-outputs)); `config/_default/` exists but is empty
-- `netlify.toml` — Hugo 0.166.0 (the max version Blowfish v3.8.0 declares; a newer local Hugo only prints an advisory "not compatible" warning), Node 22, build `hugo --minify --gc`, `HUGO_ENV=production`, `HUGO_ENABLEGITINFO=true`; deploy previews build with `--buildFuture`; security headers (CSP, HSTS), 1-year immutable caching for assets, CORS + `text/markdown` + revalidate caching for `llms*.txt`, `*.md`, `*.json`, `*.xml`, `hayorov.ru → hayorov.me` redirects, Lighthouse plugin
+- `netlify.toml` — Hugo 0.166.0 (the max version Blowfish v3.8.0 declares; a newer local Hugo only prints an advisory "not compatible" warning), Node 22, build `hugo --minify --gc`, `HUGO_ENV=production`, `HUGO_ENABLEGITINFO=true`; deploy previews build with `--buildFuture`; security headers (CSP and HSTS on `/*` — Netlify matches request URLs, so `/*.html` rules never hit pretty URLs), 1-year immutable caching for assets, CORS + `text/markdown` + revalidate caching for `llms*.txt`, `*.md`, `*.json`, `*.xml`, `hayorov.ru → hayorov.me` redirects, Lighthouse plugin
 
 ### Content (`content/`)
 
@@ -41,13 +41,13 @@ hugo new posts/my-post.md  # Create a new blog post
 - Machine-readable templates (Hugo ≥ 0.146 naming, the theme itself still uses legacy `_default/` names): `page.md`, `section.md` (Markdown twins), `page.json`, `section.json` (JSON twins), `home.llms.txt`, `home.llms-full.txt`, `home.jsonfeed.json`, `home.openapi.json`
 - `partials/llm/body.md` (page body → clean Markdown: inlines `include-resume`/`include-talks`, expands data shortcodes, turns `figure`/`youtube`/`button`/`strava`/galleries into Markdown, resolves `ref`, absolutises links) and `partials/llm/frontmatter.md`; `partials/data/*.md` build the Markdown tables from `data/`. These partials are `.md` on purpose: that maps to the plain-text `markdown` output format, so Hugo uses `text/template` and does not HTML-escape `&` in URLs (a `.txt` partial is ambiguous between two text/plain formats and gets escaped)
 - `index.html` — home layout; same as Blowfish's but without the trailing recent-articles section (the background partial already renders that list at the top)
-- `partials/`: `analytics/ga.html` (GA4, lazy-loaded on first interaction), `head.html` (Blowfish's with a `summary_large_image` Twitter-card block), `extend-head.html` (SEO/geo meta), `extend-head-uncached.html`, `favicons.html` (points at `static/favico/`), `gallery-deps.html` (shared jQuery 3.4.1 + Fancybox 3.5.7 loader), `schema.html` (JSON-LD), `home/background.html`, `recent-articles/`
+- `partials/`: `analytics/ga.html` (GA4, lazy-loaded on first interaction), `head.html` (Blowfish's with a `summary_large_image` Twitter-card block), `extend-head.html` (SEO/geo meta), `extend-head-uncached.html`, `favicons.html` (points at `static/favico/`), `gallery-deps.html` (shared jQuery 3.7.1 + Fancybox 3.5.7 loader from jsDelivr with SRI hashes; bump the hashes with the versions), `schema.html` (JSON-LD), `home/background.html`, `recent-articles/`
 - `head.html`, `home/background.html`, `recent-articles/*`, `schema.html` are modified copies of Blowfish partials. When bumping the theme, diff each against `themes/blowfish/layouts/...` and re-port the site's customisations onto the new upstream version
 - `robots.txt`
 
 ### Assets & Static Files
 
-- `assets/` — Hugo pipes: `css/custom.css` (loaded via `customCSS` param), `ava_gen4.jpg`, `background.svg`. `lib/fuse/` is an unused legacy copy of Fuse.js (the theme bundles its own) and can be deleted
+- `assets/` — Hugo pipes: `css/custom.css` (loaded via `customCSS` param; the only site stylesheet — dark-mode rules use the theme's `.dark` class, not `prefers-color-scheme`), `ava_gen4.jpg`, `background.svg`
 - `static/` — images per topic (`cycling/`, `fpv/`, `rides/`, etc.), `favico/` (favicon set + `manifest.json`, wired in via `layouts/partials/favicons.html`; `static/favicon.ico` is a copy so `/favicon.ico` isn't the theme's default), `files/` (PDFs), `stl-models/`
 - `public/` — generated output (gitignored)
 

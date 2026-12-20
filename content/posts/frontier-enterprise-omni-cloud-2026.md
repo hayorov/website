@@ -14,7 +14,7 @@ I recently had the opportunity to share my perspective on cloud evolution at Pru
 
 👉 [Frontier Enterprise 2026 — A Special Issue](https://www.frontier-enterprise.com/frontier-enterprise-2026-a-special-issue/)
 
-My interview is featured in **"Prudential's Path to an Omni-Cloud Future"** (Issue #1). A copy of the original draft is [hosted here](/materials/frontier-enterprise-2026-omni-cloud.md) for reference.
+My interview is featured in **"Prudential's Path to an Omni-Cloud Future"** (Issue #1). A copy of the published article is [hosted here (PDF)](/materials/Frontier-Enterprise-2026-MagLyt-06.pdf) for reference.
 
 This post is a distilled version of that conversation — with more context and my own framing.
 
