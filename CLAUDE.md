@@ -37,18 +37,19 @@ hugo new posts/my-post.md  # Create a new blog post
 
 ### Layouts (`layouts/`, override Blowfish defaults)
 
-- `shortcodes/`: `include-resume.html`, `include-talks.html`, `strava.html`, `foldergallery.html`, `biketimeline.html`, plus the data-driven Markdown shortcodes `talks-table.html`, `publications-table.html`, `publications-offline.html` (must be invoked with `{{% %}}`, they emit Markdown)
+- `shortcodes/`: `include-resume.html`, `include-talks.html`, `strava.html`, `foldergallery.html`, `biketimeline.html`, `figure.html` (Blowfish's figure, but finds static/ images and serves resized WebP; alt falls back to the caption), plus the data-driven Markdown shortcodes `talks-table.html`, `publications-table.html`, `publications-offline.html` (must be invoked with `{{% %}}`, they emit Markdown)
 - Machine-readable templates (Hugo ≥ 0.146 naming, the theme itself still uses legacy `_default/` names): `page.md`, `section.md` (Markdown twins), `page.json`, `section.json` (JSON twins), `home.llms.txt`, `home.llms-full.txt`, `home.jsonfeed.json`, `home.openapi.json`
 - `partials/llm/body.md` (page body → clean Markdown: inlines `include-resume`/`include-talks`, expands data shortcodes, turns `figure`/`youtube`/`button`/`strava`/galleries into Markdown, resolves `ref`, absolutises links) and `partials/llm/frontmatter.md`; `partials/data/*.md` build the Markdown tables from `data/`. These partials are `.md` on purpose: that maps to the plain-text `markdown` output format, so Hugo uses `text/template` and does not HTML-escape `&` in URLs (a `.txt` partial is ambiguous between two text/plain formats and gets escaped)
+- `_markup/render-image.html` (Markdown images → resized WebP like `figure`), `_markup/render-heading.html` (Blowfish's, with a `<span>` scroll anchor because `<div>` is invalid inside headings)
 - `index.html` — home layout; same as Blowfish's but without the trailing recent-articles section (the background partial already renders that list at the top)
-- `partials/`: `analytics/ga.html` (GA4, lazy-loaded on first interaction), `head.html` (Blowfish's with a `summary_large_image` Twitter-card block), `extend-head.html` (SEO/geo meta), `extend-head-uncached.html`, `favicons.html` (points at `static/favico/`), `gallery-deps.html` (shared jQuery 3.7.1 + Fancybox 3.5.7 loader from jsDelivr with SRI hashes; bump the hashes with the versions), `schema.html` (JSON-LD), `home/background.html`, `recent-articles/`
-- `head.html`, `home/background.html`, `recent-articles/*`, `schema.html` are modified copies of Blowfish partials. When bumping the theme, diff each against `themes/blowfish/layouts/...` and re-port the site's customisations onto the new upstream version
+- `partials/`: `analytics/ga.html` (GA4, lazy-loaded on first interaction), `head.html` (Blowfish's with a `summary_large_image` Twitter-card block), `extend-head.html` (SEO/geo meta), `extend-head-uncached.html`, `favicons.html` (points at `static/favico/`), `gallery-deps.html` (shared jQuery 3.7.1 + Fancybox 3.5.7 loader from jsDelivr with SRI hashes; bump the hashes with the versions), `schema.html` (JSON-LD), `home/background.html`, `recent-articles/` (plain `<ul>` of the latest posts, styled by the "Home" section of `custom.css`), `image/variants.html` (returns WebP srcset variants + a lightbox-size copy for an image resource; applies EXIF orientation first)
+- `head.html`, `home/background.html`, `recent-articles/*`, `schema.html`, `shortcodes/figure.html`, `_markup/render-heading.html` and `_markup/render-image.html` are modified copies of Blowfish templates. When bumping the theme, diff each against `themes/blowfish/layouts/...` and re-port the site's customisations onto the new upstream version
 - `robots.txt`
 
 ### Assets & Static Files
 
 - `assets/` — Hugo pipes: `css/custom.css` (loaded via `customCSS` param; the only site stylesheet — dark-mode rules use the theme's `.dark` class, not `prefers-color-scheme`), `ava_gen4.jpg`, `background.svg`
-- `static/` — images per topic (`cycling/`, `fpv/`, `rides/`, etc.), `favico/` (favicon set + `manifest.json`, wired in via `layouts/partials/favicons.html`; `static/favicon.ico` is a copy so `/favicon.ico` isn't the theme's default), `files/` (PDFs), `stl-models/`
+- `static/` — images per topic (`cycling/`, `fpv/`, `rides/`, etc.), `favico/` (favicon set + `manifest.json`, wired in via `layouts/partials/favicons.html`; `static/favicon.ico` is a copy so `/favicon.ico` isn't the theme's default), `files/` (PDFs), `stl-models/`. `static/` is also mounted into `assets/` (`[module]` in `hugo.toml`) so `figure`, `foldergallery`, `biketimeline`, `strava` and Markdown images can resize the photos with `resources.Get`; originals are still published as-is
 - `public/` — generated output (gitignored)
 
 ## Content Authoring
@@ -112,6 +113,8 @@ Theme upgrade: `git -C themes/blowfish fetch --tags && git -C themes/blowfish ch
 - Styles live in `assets/css/custom.css` — no inline CSS in shortcodes
 - jQuery/Fancybox loaded only via `gallery-deps.html`, never duplicated
 - Maintain accessibility (semantic HTML, ARIA labels, alt text) and lazy loading on gallery images
+- Images: never link a multi-MB original into a page; go through `partials/image/variants.html` (or the shortcodes/hooks that use it) so pages get WebP with `width`/`height`. The first local image on a page gets `fetchpriority="high"` instead of `loading="lazy"` (page `Store` key `firstImageDone`)
+- Overridden templates use Tailwind classes only if they already exist in `themes/blowfish/assets/css/compiled/main.css`; the theme ships pre-compiled CSS, so any other utility silently does nothing. Put such styles in `custom.css`
 - Strava heatmaps: `static/rides/static-DD-MM-YYYY.jpg`
 - Talks, publications and profile facts live in `data/*.yaml`; the Markdown pages only hold prose and the `{{% … %}}` shortcodes
 

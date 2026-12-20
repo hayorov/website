@@ -4,7 +4,8 @@
   Usage: {{< biketimeline src="cycling" >}}
 
   Parameters:
-    - src (required): Path to directory containing bike photos (relative to /static)
+    - src (required): Path to directory containing bike photos (relative to /static;
+      resized to WebP through assets/, see hugo.toml [module])
 
   File naming convention: ##BikeNameMonYY.jpg (e.g., 00BigBlueJul21.jpg)
     - First 2 digits: Sorting order (00, 01, 02, etc.)
@@ -63,11 +64,19 @@
                     <span class="date-month">{{ $month }}</span>
                     <span class="date-year">{{ $year }}</span>
                 </div>
-                <div class="timeline-marker"></div>
+                <div class="timeline-marker" aria-hidden="true"></div>
                 <div class="timeline-content">
-                    <a href="{{ $src | absURL }}" data-fancybox="bike-timeline" data-caption="{{ $month }} {{ $year }}">
-                        <img src="{{ $src | absURL }}" alt="Bike - {{ $month }} {{ $year }}" loading="lazy">
+                    {{ with resources.Get $src }}
+                    {{/* Shown 400 px tall, up to ~600 px wide: 600/900 w WebP variants */}}
+                    {{ $v := partial "image/variants.html" (dict "res" . "widths" (slice 600 900) "full" 2048) }}
+                    <a href="{{ $v.full.RelPermalink }}" data-fancybox="bike-timeline" data-caption="{{ $month }} {{ $year }}">
+                        <img src="{{ $v.img.RelPermalink }}"{{ with $v.srcset }} srcset="{{ . }}" sizes="(min-width: 768px) 40vw, 90vw"{{ end }} width="{{ $v.width }}" height="{{ $v.height }}" alt="Bike, {{ $month }} {{ $year }}" loading="lazy" decoding="async">
                     </a>
+                    {{ else }}
+                    <a href="{{ $src | absURL }}" data-fancybox="bike-timeline" data-caption="{{ $month }} {{ $year }}">
+                        <img src="{{ $src | absURL }}" alt="Bike, {{ $month }} {{ $year }}" loading="lazy" decoding="async">
+                    </a>
+                    {{ end }}
                 </div>
             </div>
         {{ end }}

@@ -9,7 +9,8 @@
   Supported formats: .jpg, .jpeg, .png, .gif, .webp, .bmp, .svg
 
   Creates a responsive flexbox gallery with Fancybox lightbox functionality.
-  Images are lazy-loaded for better performance.
+  Thumbnails and lightbox images are resized WebP (static/ is mounted into assets/,
+  see hugo.toml [module]); images are lazy-loaded with width/height set.
   All styling is in assets/css/custom.css under "Gallery Styles".
 */}}
 {{ partial "gallery-deps.html" . }}
@@ -21,11 +22,30 @@
         {{ $ext := path.Ext .Name | lower }}
         {{ if or (eq $ext ".jpg") (eq $ext ".jpeg") (eq $ext ".png") (eq $ext ".gif") (eq $ext ".webp") (eq $ext ".bmp") (eq $ext ".svg") }}
             {{ $src := print $gallaryName "/" .Name }}
+            {{ $alt := .Name | replaceRE `\.(jpg|jpeg|png|gif|webp|bmp|svg)$` `` | humanize }}
             <figure>
-                <a data-fancybox="gallery" href="{{ $src | absURL }}"><img src="{{ $src | absURL }}" alt="{{ .Name | replaceRE `\.(jpg|jpeg|png|gif|webp|bmp|svg)$` `` | humanize }}" loading="lazy" decoding="async"></a>
-                <figcaption>
-                    <h6>{{ .Name }}</h6>
-                </figcaption>
+            {{ with resources.Get $src }}
+                {{/* Rows are 400 px tall from 768 px up and 150-200 px tall below (custom.css
+                     "Gallery"): height-based 1x/2x variants per breakpoint, WebP. */}}
+                {{ $full := . }}
+                {{ $sm := . }}{{ $sm2 := . }}{{ $lg := . }}{{ $lg2 := . }}
+                {{ if not (in (slice "svg" "svg+xml" "gif") .MediaType.SubType) }}
+                    {{ $o := .Filter images.AutoOrient }}
+                    {{ $full = cond (gt $o.Width 2048) ($o.Resize "2048x webp q85") ($o.Process "webp q85") }}
+                    {{ $sm = cond (gt $o.Height 300) ($o.Resize "x300 webp q75") ($o.Process "webp q75") }}
+                    {{ $sm2 = cond (gt $o.Height 600) ($o.Resize "x600 webp q75") ($o.Process "webp q75") }}
+                    {{ $lg = cond (gt $o.Height 400) ($o.Resize "x400 webp q78") ($o.Process "webp q78") }}
+                    {{ $lg2 = cond (gt $o.Height 800) ($o.Resize "x800 webp q78") ($o.Process "webp q78") }}
+                {{ end }}
+                {{ $first := not ($.Page.Store.Get "firstImageDone") }}
+                {{ $.Page.Store.Set "firstImageDone" true }}
+                <a data-fancybox="gallery" href="{{ $full.RelPermalink }}"><picture>
+                    {{- if ne $sm $lg }}<source media="(max-width: 767px)" srcset="{{ $sm.RelPermalink }} 1x, {{ $sm2.RelPermalink }} 2x">{{ end -}}
+                    <img src="{{ $lg.RelPermalink }}"{{ if ne $lg $lg2 }} srcset="{{ $lg.RelPermalink }} 1x, {{ $lg2.RelPermalink }} 2x"{{ end }} width="{{ $lg.Width }}" height="{{ $lg.Height }}" alt="{{ $alt }}" {{ if $first }}fetchpriority="high"{{ else }}loading="lazy"{{ end }} decoding="async">
+                </picture></a>
+            {{ else }}
+                <a data-fancybox="gallery" href="{{ $src | absURL }}"><img src="{{ $src | absURL }}" alt="{{ $alt }}" loading="lazy" decoding="async"></a>
+            {{ end }}
             </figure>
         {{ end }}
     {{ end }}

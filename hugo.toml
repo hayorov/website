@@ -5,6 +5,17 @@ theme = "blowfish"
 enableRobotsTXT = true
 enableGitInfo = true
 
+# static/ is also mounted into assets/ so shortcodes and render hooks can resize the
+# photos kept there (figure, foldergallery, biketimeline, strava, Markdown images).
+# Declaring a mount for a target replaces Hugo's default for it, hence assets -> assets.
+[module]
+  [[module.mounts]]
+    source = "assets"
+    target = "assets"
+  [[module.mounts]]
+    source = "static"
+    target = "assets"
+
 [services.googleAnalytics]
   id = "G-757Y123ZRP"
 

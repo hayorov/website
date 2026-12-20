@@ -1,0 +1,39 @@
+{{- /*
+  Responsive WebP variants of an image resource.
+
+  Usage: {{ $v := partial "image/variants.html" (dict "res" $resource "widths" (slice 640 960 1280) "full" 2048) }}
+  Returns a dict:
+    img     smallest-but-adequate variant for src (≤ 960 px wide when available)
+    srcset  "url 640w, url 960w, …" string; widths larger than the original are skipped
+    width/height  intrinsic size of the largest variant (for aspect-ratio / no layout shift)
+    full    WebP capped at `full` px wide, for lightbox links
+  EXIF orientation is applied first because resizing drops the EXIF block.
+  SVG and GIF (possibly animated) are returned untouched.
+*/ -}}
+{{- $res := .res -}}
+{{- $widths := .widths | default (slice 640 960 1280) -}}
+{{- $fullW := .full | default 2048 -}}
+{{- $q := .quality | default 80 -}}
+{{- $out := dict "img" $res "srcset" "" "width" $res.Width "height" $res.Height "full" $res -}}
+{{- if not (in (slice "svg" "svg+xml" "gif") $res.MediaType.SubType) -}}
+  {{- $o := $res.Filter images.AutoOrient -}}
+  {{- $set := slice -}}
+  {{- $last := "" -}}
+  {{- $src := "" -}}
+  {{- range $widths -}}
+    {{- if lt . $o.Width -}}
+      {{- $r := $o.Resize (printf "%dx webp q%d" . $q) -}}
+      {{- $set = $set | append (printf "%s %dw" $r.RelPermalink .) -}}
+      {{- $last = $r -}}
+      {{- if or (not $src) (le . 960) -}}{{- $src = $r -}}{{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- if not $last -}}
+    {{- $last = $o.Process (printf "webp q%d" $q) -}}
+    {{- $set = $set | append (printf "%s %dw" $last.RelPermalink $last.Width) -}}
+    {{- $src = $last -}}
+  {{- end -}}
+  {{- $full := cond (gt $o.Width $fullW) ($o.Resize (printf "%dx webp q85" $fullW)) ($o.Process "webp q85") -}}
+  {{- $out = dict "img" $src "srcset" (delimit $set ", ") "width" $last.Width "height" $last.Height "full" $full -}}
+{{- end -}}
+{{- return $out -}}
