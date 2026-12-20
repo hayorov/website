@@ -4,7 +4,7 @@ Guidance for Claude Code when working in this repository.
 
 ## Project Overview
 
-Personal website of Alex Khaerov (<https://hayorov.me/>), built with **Hugo** and the **Blowfish v3** theme (git submodule at `themes/blowfish`, pinned to a release tag — currently `v3.8.0`). Deployed to Netlify. Content: blog posts, resume, talks, publications, academic profile, and hobbies (cycling, FPV/UAV).
+Personal website of Alex Khaerov (<https://hayorov.me/>), built with **Hugo** and the **Blowfish v3** theme (git submodule at `themes/blowfish`, pinned to a release tag — currently `v3.13.0`). Deployed to Netlify. Content: blog posts, resume, talks, publications, academic profile, and hobbies (cycling, FPV/UAV).
 
 ## Commands
 
@@ -21,7 +21,7 @@ hugo new posts/my-post.md  # Create a new blog post
 ### Configuration
 
 - `hugo.toml` — single source of config: site params, Blowfish theme settings (`colorScheme = "congo"`, `defaultAppearance = "dark"`, background homepage layout), author profile, menus, GA4 ID (`[services.googleAnalytics]`), `[markup]` block (Blowfish's required Goldmark/highlight settings — Hugo does not merge a theme's markup config, so they must live here), `[mediaTypes]`/`[outputFormats]`/`[outputs]` for the machine-readable outputs (see [LLM-friendly outputs](#llm-friendly-outputs)); `config/_default/` exists but is empty
-- `netlify.toml` — Hugo 0.166.0 (the max version Blowfish v3.8.0 declares; a newer local Hugo only prints an advisory "not compatible" warning), Node 22, build `hugo --minify --gc`, `HUGO_ENV=production`, `HUGO_ENABLEGITINFO=true`; deploy previews build with `--buildFuture`; security headers (CSP and HSTS on `/*` — Netlify matches request URLs, so `/*.html` rules never hit pretty URLs), 1-year immutable caching for assets, CORS + `text/markdown` + revalidate caching for `llms*.txt`, `*.md`, `*.json`, `*.xml`, `hayorov.ru → hayorov.me` redirects, Lighthouse plugin
+- `netlify.toml` — Hugo 0.172.3 (the max version Blowfish v3.13.0 declares; a newer local Hugo only prints an advisory "not compatible" warning), Node 22, build `hugo --minify --gc`, `HUGO_ENV=production`, `HUGO_ENABLEGITINFO=true`; deploy previews build with `--buildFuture`; security headers (CSP and HSTS on `/*` — Netlify matches request URLs, so `/*.html` rules never hit pretty URLs), 1-year immutable caching for assets, CORS + `text/markdown` + revalidate caching for `llms*.txt`, `*.md`, `*.json`, `*.xml`, `hayorov.ru → hayorov.me` redirects, Lighthouse plugin
 
 ### Content (`content/`)
 
