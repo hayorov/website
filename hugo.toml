@@ -4,6 +4,7 @@ title = "Alex Khaerov"
 theme = "blowfish"
 enableRobotsTXT = true
 enableGitInfo = true
+timeout = "120s"
 
 # static/ is also mounted into assets/ so shortcodes and render hooks can resize the
 # photos kept there (figure, foldergallery, biketimeline, strava, Markdown images).

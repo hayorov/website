@@ -1,3 +1,4 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
 # Netlify Build Configuration
 [build]
   command = "hugo --minify --gc"
@@ -19,6 +20,7 @@
   command = "hugo --minify --gc --buildFuture -b $DEPLOY_PRIME_URL"
   [context.deploy-preview.environment]
     HUGO_ENV = "staging"
+    HUGO_ENABLEGITINFO = "false"
 
 # Branch Deploy context
 [context.branch-deploy]
