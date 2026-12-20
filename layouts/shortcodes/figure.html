@@ -1,0 +1,57 @@
+{{- /*
+  Override of Blowfish's figure shortcode (same parameters). Differences:
+  - finds images from static/ too (mounted into assets/, see hugo.toml [module]),
+    with or without a leading slash in src
+  - serves resized WebP (640/960/1280 w) with width/height, instead of 800/1280 in
+    the original format (multi-MB PNGs stayed multi-MB)
+  - sizes matches the article column instead of 50vw/65vw
+  - alt falls back to the caption text
+  - the first local image on a page loads eagerly with high priority (likely LCP)
+*/ -}}
+{{ $disableImageOptimization := .Site.Params.disableImageOptimization | default false }}
+{{ if .Get "default" }}
+  {{ partial "hugo-embedded/shortcodes/figure-default.html" . }}
+{{ else }}
+  {{- $url := urls.Parse (.Get "src") }}
+  {{- $altText := .Get "alt" | default (.Get "caption" | markdownify | plainify) }}
+  {{- $caption := .Get "caption" }}
+  {{- $href := .Get "href" }}
+  {{- $class := .Get "class" }}
+  {{- $figureClass := .Get "figureClass" }}
+  {{- $target := .Get "target" | default "_blank" }}
+  {{- $nozoom := .Get "nozoom" | default false -}}
+  {{- $imgClass := printf "my-0 rounded-md%s%s" (cond (ne $nozoom false) " nozoom" "") (cond (ne $class "") (print " " $class) "") }}
+
+  <figure{{ with $figureClass }} class="{{ . }}"{{ end }}>
+  {{- with $href }}<a href="{{ . }}" {{ with $target }}target="{{ . }}"{{ end }}{{ if and $altText (eq $target "_blank") }} data-new-tab-note="{{ i18n "article.opens_new_tab" }}"{{ end }} class="inline-block">{{ end -}}
+  {{- if findRE "^https?" $url.Scheme }}
+      <img class="{{ $imgClass }}" src="{{ $url.String }}" alt="{{ $altText }}" loading="lazy" decoding="async">
+  {{- else }}
+    {{- $resource := or ($.Page.Resources.GetMatch $url.Path) (resources.Get (strings.TrimPrefix "/" $url.Path)) }}
+    {{- with $resource }}
+      {{- if or $disableImageOptimization (in (slice "svg" "svg+xml") .MediaType.SubType) }}
+        <img class="{{ $imgClass }}" src="{{ .RelPermalink }}" alt="{{ $altText }}" loading="lazy" decoding="async">
+      {{- else }}
+        {{- $v := partial "image/variants.html" (dict "res" .) }}
+        {{- $first := not ($.Page.Store.Get "firstImageDone") }}
+        {{- $.Page.Store.Set "firstImageDone" true }}
+        <img
+          class="{{ $imgClass }}"
+          {{ if $first }}fetchpriority="high"{{ else }}loading="lazy"{{ end }}
+          decoding="async"
+          alt="{{ $altText }}"
+          width="{{ $v.width }}"
+          height="{{ $v.height }}"
+          src="{{ $v.img.RelPermalink }}"
+          {{ with $v.srcset }}srcset="{{ . }}"
+          sizes="(min-width: 768px) 720px, 100vw"{{ end }}
+          data-zoom-src="{{ $v.full.RelPermalink }}">
+      {{- end }}
+    {{- else }}
+      <img class="{{ $imgClass }}" src="{{ $url.String }}" alt="{{ $altText }}" loading="lazy" decoding="async">
+    {{- end }}
+  {{- end }}
+  {{ if $href }}</a>{{ end }}
+  {{ with $caption }}<figcaption>{{ . | markdownify }}</figcaption>{{ end }}
+  </figure>
+{{- end -}}

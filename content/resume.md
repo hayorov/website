@@ -32,8 +32,8 @@ I lead global engineering teams and stay close to the code. Patents granted in t
   We designed it as cloud-native microservices running on GCP, AWS and Azure, and shipped the first production version in 9 months, working closely with product and with early adopters.
   The platform later became a [Google Cloud customer case study](https://cloud.google.com/customers/chainstack).
 
-- **Software Engineering Manager**
-  Ingram Micro Cloud (now CloudBlue), Irvine, CA\
+- **Software Engineering Unit Manager**
+  Ingram Micro Cloud (now CloudBlue), Moscow, Russia\
    _Dec 2015 – Sep 2018_\
    Ran a software development unit of about 35 engineers in three teams, one of them remote, building the APS Connect service (later CloudBlue Connect).
   Owned planning, architecture and delivery together with program management, and stayed in code reviews and acceptance testing. Stack: Python (Django, Flask), JavaScript (Vue, Angular), GCP and AWS.

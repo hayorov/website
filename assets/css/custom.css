@@ -1,61 +1,12 @@
 /* Custom Responsive Design Enhancements */
 
 /* ==========================================================================
-   Skip Link for Accessibility
-   ========================================================================== */
-
-.skip-link {
-    position: absolute;
-    top: -40px;
-    left: 0;
-    background: #000;
-    color: #fff;
-    padding: 8px 16px;
-    text-decoration: none;
-    z-index: 100;
-}
-
-.skip-link:focus {
-    top: 0;
-}
-
-/* ==========================================================================
    Focus Indicators for Accessibility
    ========================================================================== */
 
 a:focus-visible, button:focus-visible, input:focus-visible {
     outline: 2px solid #4A9EFF;
     outline-offset: 2px;
-}
-
-/* ==========================================================================
-   Tables - Responsive Design
-   ========================================================================== */
-
-/* Wrapper for tables to enable horizontal scrolling on mobile */
-.content table {
-    display: block;
-    overflow-x: auto;
-    -webkit-overflow-scrolling: touch;
-    margin-bottom: 1.5rem;
-}
-
-/* Ensure table cells have proper spacing on mobile */
-@media (max-width: 767px) {
-    table {
-        font-size: 80%;
-    }
-
-    td, th {
-        padding: 0.4rem 0.3rem;
-        font-size: 0.85rem;
-    }
-
-    /* Make very wide tables scrollable */
-    .content table {
-        width: 100%;
-        border: 1px solid #e5e5e5;
-    }
 }
 
 /* ==========================================================================
@@ -199,40 +150,11 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 }
 
 /* ==========================================================================
-   Touch-Friendly Improvements
-   ========================================================================== */
-
-/* Larger tap targets for mobile */
-@media (max-width: 767px) {
-    .sidebar-nav-item {
-        padding: 0.5rem 0;
-        font-size: 1.1rem;
-    }
-
-    .social a {
-        padding: 0.5rem 0.75rem;
-        font-size: 1.3rem;
-    }
-
-    /* Ensure links have enough spacing */
-    a {
-        min-height: 44px;
-        display: inline-flex;
-        align-items: center;
-    }
-}
-
-/* ==========================================================================
    Content Spacing Optimizations
    ========================================================================== */
 
 /* Better spacing on mobile */
 @media (max-width: 767px) {
-    .content {
-        padding-top: 1rem;
-        padding-bottom: 1rem;
-    }
-
     h1 {
         font-size: 1.85rem;
     }
@@ -258,69 +180,6 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 /* Ensure all images are responsive */
 img {
     max-width: 100%;
-}
-
-/* Avatar/Profile images */
-.img--headshot {
-    width: 100px !important;
-    height: 100px !important;
-}
-
-@media (min-width: 768px) {
-    .img--headshot {
-        width: 115px !important;
-        height: 115px !important;
-    }
-}
-
-
-/* ==========================================================================
-   Site Version in Sidebar
-   ========================================================================== */
-
-.site-version-sidebar {
-    margin-top: 1rem;
-    padding-top: 0.5rem;
-    border-top: 1px solid rgba(255, 255, 255, 0.1);
-    font-size: 0.75rem;
-    text-align: center;
-    opacity: 0.85;
-}
-
-.site-version-sidebar .version-line {
-    margin: 0.25rem 0;
-    line-height: 1.4;
-}
-
-.site-version-sidebar a {
-    color: inherit;
-    text-decoration: none;
-    border-bottom: 1px dotted rgba(255, 255, 255, 0.3);
-    transition: all 0.2s ease;
-}
-
-.site-version-sidebar a:hover {
-    opacity: 1;
-    border-bottom-color: rgba(255, 255, 255, 0.6);
-}
-
-/* ==========================================================================
-   Disqus Branding Removal
-   ========================================================================== */
-
-/* Hide Disqus branding text */
-.dsq-brlink,
-#dsq-brlink,
-a.dsq-brlink,
-a[href*="disqus.com"][class*="brlink"],
-.logo-disqus {
-    display: none !important;
-    visibility: hidden !important;
-}
-
-/* Hide "powered by Disqus" footer that gets injected */
-#disqus_thread a[href*="disqus.com"]:not([href*="embed"]) {
-    display: none !important;
 }
 
 /* ==========================================================================
@@ -443,7 +302,7 @@ a[href*="disqus.com"][class*="brlink"],
     font-weight: 300;
     letter-spacing: 0.15em;
     text-transform: uppercase;
-    color: #e5e5e5;
+    color: #525252;
     margin-bottom: 0.25rem;
 }
 
@@ -452,7 +311,7 @@ a[href*="disqus.com"][class*="brlink"],
     font-size: 2.5rem;
     font-weight: 200;
     letter-spacing: -0.02em;
-    color: #fff;
+    color: #171717;
     line-height: 1;
 }
 
@@ -493,6 +352,40 @@ a[href*="disqus.com"][class*="brlink"],
 
 .timeline-item:nth-child(even):hover .timeline-date::before {
     border-color: transparent rgba(0,0,0,0.4) transparent transparent;
+}
+
+/* Dark mode: the light-mode lines and text above are dark-on-dark */
+.dark .timeline-date .date-month {
+    color: #e5e5e5;
+}
+
+.dark .timeline-date .date-year {
+    color: #fff;
+}
+
+.dark .bike-timeline::before {
+    background: linear-gradient(
+        to bottom,
+        rgba(255,255,255,0.1) 0%,
+        rgba(255,255,255,0.25) 50%,
+        rgba(255,255,255,0.1) 100%
+    );
+}
+
+.dark .timeline-date::after {
+    background: linear-gradient(to right, rgba(255,255,255,0.15), rgba(255,255,255,0.35));
+}
+
+.dark .timeline-item:nth-child(even) .timeline-date::after {
+    background: linear-gradient(to left, rgba(255,255,255,0.15), rgba(255,255,255,0.35));
+}
+
+.dark .timeline-date::before {
+    border-color: transparent transparent transparent rgba(255,255,255,0.35);
+}
+
+.dark .timeline-item:nth-child(even) .timeline-date::before {
+    border-color: transparent rgba(255,255,255,0.35) transparent transparent;
 }
 
 /* Refined Image Container */
@@ -651,17 +544,23 @@ a[href*="disqus.com"][class*="brlink"],
    Gallery Styles (Foldergallery)
    ========================================================================== */
 
-figure {
+/* Each image sits in <figure><a><picture><img>: the figure and link must grow too,
+   otherwise every image keeps its intrinsic width and the rows don't fill */
+div.gallery figure {
     margin: 0;
-}
-
-figcaption {
-    display: none;
+    flex: 1 1 auto;
+    display: flex;
 }
 
 div.gallery {
     display: flex;
     flex-wrap: wrap;
+}
+
+/* Keeps a lone image on the last row at its own width instead of stretching (and cropping) it */
+div.gallery::after {
+    content: '';
+    flex-grow: 999;
 }
 
 div.gallery a {
@@ -673,8 +572,15 @@ div.gallery a {
     border: 0 none;
 }
 
+/* foldergallery wraps each img in <picture>; keep the img as the flex item */
+div.gallery picture {
+    display: contents;
+}
+
 div.gallery a img {
-    height: 450px;
+    /* width/height attributes only give the aspect ratio; the row height sets the size */
+    width: auto;
+    height: 400px;
     object-fit: cover;
     flex-grow: 1;
     border-radius: 0;
@@ -695,15 +601,6 @@ div.gallery a img {
        and otherwise prints as a stray rounded block at the top of the page */
     #the-top {
         display: none !important;
-    }
-
-    .sidebar {
-        display: none;
-    }
-
-    .content {
-        margin-left: 0;
-        max-width: 100%;
     }
 }
 
@@ -759,9 +656,9 @@ div.gallery a img {
 }
 
 @media (max-width: 767px) {
-    .glass-container {
-        padding: 1.5rem;
-        margin: 0 1rem;
+    .glass-container,
+    .glass-container.compact {
+        padding: 1.25rem;
     }
 }
 
@@ -770,3 +667,144 @@ div.gallery a img {
     background: rgba(0, 0, 0, 0.2);
     border: 1px solid rgba(255, 255, 255, 0.05);
 }
+
+/* ==========================================================================
+   Home: profile card and recent articles
+   (layouts/partials/home/background.html, layouts/partials/recent-articles/list.html;
+   the theme's compiled Tailwind has no utilities for these, so they live here)
+   ========================================================================== */
+
+.home-hero {
+    gap: 2rem;
+}
+
+.home-avatar {
+    flex-shrink: 0;
+    width: 8rem;
+    height: 8rem;
+}
+
+/* The card sits inside .prose, whose picture/img margins pushed the avatar out of its box */
+.home-avatar picture,
+.home-avatar img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+}
+
+.home-intro > * {
+    text-align: center;
+}
+
+.recent-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.recent-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.125rem;
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.5rem;
+    text-decoration: none;
+    transition: background-color 0.15s ease;
+}
+
+.recent-item:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.dark .recent-item:hover {
+    background-color: rgba(255, 255, 255, 0.06);
+}
+
+.recent-date {
+    font-size: 0.75rem;
+    line-height: 1.25rem;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+    color: #737373;
+}
+
+.dark .recent-date {
+    color: #a3a3a3;
+}
+
+.recent-title {
+    font-size: 1rem;
+    line-height: 1.5rem;
+    font-weight: 700;
+    color: #262626;
+    transition: color 0.15s ease;
+}
+
+.dark .recent-title {
+    color: #e5e5e5;
+}
+
+.recent-item:hover .recent-title {
+    color: rgba(var(--color-primary-600), 1);
+}
+
+.dark .recent-item:hover .recent-title {
+    color: rgba(var(--color-primary-400), 1);
+}
+
+@media (min-width: 640px) {
+    .home-avatar {
+        width: 10rem;
+        height: 10rem;
+    }
+
+    .recent-item {
+        flex-direction: row;
+        align-items: baseline;
+        gap: 1rem;
+    }
+
+    .recent-date {
+        flex: 0 0 7rem;
+        font-size: 0.875rem;
+    }
+}
+
+@media (min-width: 768px) {
+    .home-avatar {
+        width: 12rem;
+        height: 12rem;
+    }
+}
+
+@media (max-width: 767px) {
+    .glass-container.compact {
+        padding: 0.75rem 0.5rem;
+    }
+}
+
+/* ==========================================================================
+   Reduced motion
+   ========================================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    .creative-avatar,
+    .timeline-item {
+        animation: none;
+        opacity: 1;
+    }
+
+    .creative-avatar,
+    .timeline-content a,
+    .timeline-content img,
+    .timeline-marker,
+    .recent-item,
+    .recent-title {
+        transition: none;
+    }
+}
+

@@ -22,7 +22,10 @@ Usage:
             {{ $date := .Get 2 | default "Dec 31, 2021" }}
 
             <a href="https://www.strava.com/athletes/{{ $athleteId }}" target="_blank" rel="noopener noreferrer">
-              <img src="/rides/static-31-12-2021.jpg"
+              {{ $heat := resources.Get "rides/static-31-12-2021.jpg" }}
+              {{ $v := partial "image/variants.html" (dict "res" $heat "widths" (slice 640 960)) }}
+              <img src="{{ $v.img.RelPermalink }}"{{ with $v.srcset }} srcset="{{ . }}" sizes="(min-width: 768px) 480px, 100vw"{{ end }}
+                width="{{ $v.width }}" height="{{ $v.height }}" loading="lazy" decoding="async"
                 alt="Cycling activity heatmap showing rides around Singapore and Southeast Asia">
             </a>
             <div class="bottom-right-text">as of {{ $date }}</div>

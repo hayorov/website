@@ -40,7 +40,7 @@
           {{ $style = printf "object-position: %s;" . }}
           {{ end }}
           <img id="background-image" class="nozoom mt-0 mr-0 mb-0 ml-0 h-screen w-full object-cover"
-            src="{{ $homepageImage.RelPermalink }}" role="presentation" {{ if $style }}style="{{ $style | safeCSS }}" {{
+            src="{{ $homepageImage.RelPermalink }}" alt="" role="presentation" {{ if $style }}style="{{ $style | safeCSS }}" {{
             end }}>
           <div
             class="from-neutral absolute inset-0 h-screen bg-gradient-to-t to-transparent mix-blend-normal dark:from-neutral-800">
@@ -52,7 +52,7 @@
         </div>
         <div class="relative z-10 flex flex-col items-center justify-center px-1 py-1 text-center">
           <div class="glass-container w-full">
-            <div class="flex flex-col items-center justify-center gap-8 text-center">
+            <div class="home-hero flex flex-col items-center justify-center text-center">
               {{ with .Site.Params.Author.image }}
               {{ $authorImage := "" }}
               {{ if or (strings.HasPrefix . "http:") (strings.HasPrefix . "https:") }}
@@ -79,7 +79,7 @@
               {{ $shortSide := int (math.Min $authorImage.Width $authorImage.Height) }}
               {{ $squareImage = $authorImage.Crop (printf "%dx%d" $shortSide $shortSide ) }}
               {{ end }}
-              <div class="flex-shrink-0 w-32 h-32 sm:w-40 sm:h-40 md:w-48 md:h-48">
+              <div class="home-avatar">
                 {{ if $optimized }}
                 <picture>
                   <source type="image/webp"
@@ -127,15 +127,13 @@
 
               </div>
             </div>
-            <section class="prose dark:prose-invert w-full mt-4 text-center mx-auto [&>*]:text-center">{{ .Content }}
+            <section class="home-intro prose dark:prose-invert w-full mt-4 text-center mx-auto">{{ .Content }}
             </section>
           </div>
         </div>
 
       </div>
     </div>
-  </div>
-  </div>
   </div>
 </article>
 
