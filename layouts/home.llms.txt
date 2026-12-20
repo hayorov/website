@@ -21,7 +21,7 @@ Key facts:
 - Location: {{ $profile.location }}
 - Contact: {{ $profile.email }}
 - Experience: {{ $profile.years_of_experience }} years in cloud infrastructure, platform engineering and engineering leadership
-- Patents: {{ len $profile.patents }} US patents in cloud service integration
+- Patents: {{ len $profile.patents }} granted patents (US and European Patent Office) in cloud service integration
 - Education: {{ range $i, $e := $profile.education }}{{ if $i }}; {{ end }}{{ $e.degree }}, {{ $e.institution }} ({{ $e.start }}–{{ $e.end }}){{ end }}
 - Languages: {{ range $i, $l := $profile.languages }}{{ if $i }}, {{ end }}{{ $l.language }} ({{ $l.level }}){{ end }}
 
@@ -66,7 +66,7 @@ Every HTML page has a Markdown twin at `<page-url>index.md` and a JSON twin at `
 
 ## Patents
 {{ range $profile.patents }}
-- [{{ .id }}]({{ .url }}): {{ .title }} — filed {{ .filed }}, published {{ .published }}, assignee {{ .assignee }}
+- [{{ .id }}]({{ .url }}): {{ .title }} ({{ .office }}, granted {{ .granted }}, family {{ .family }})
 {{- end }}
 
 ## Open source

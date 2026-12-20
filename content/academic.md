@@ -1,7 +1,7 @@
 ---
 title: "Academic Profile"
-description: "Alex Khaerov — Academic credentials, research interests, patents, publications, and professional contributions in cloud infrastructure, platform engineering, and distributed systems."
-date: 2026-05-17
+description: "Alex Khaerov: academic credentials, research interests, patents, publications, and professional contributions in cloud and AI infrastructure, platform engineering and distributed systems."
+date: 2026-12-20
 draft: false
 showDate: false
 showReadingTime: false
@@ -12,7 +12,7 @@ layout: "simple"
 ---
 
 **Alex Khaerov**  
-Director, Head of GTIS Cloud  
+Director, Head of GT Cloud & Platforms  
 Prudential plc, Singapore
 
 📧 alex@hayorov.me · 🔗 [LinkedIn](https://linkedin.com/in/alexkhaerov) · 💻 [GitHub](https://github.com/hayorov)
@@ -24,11 +24,11 @@ Prudential plc, Singapore
 My work bridges industry practice and academic inquiry in large-scale distributed systems, focusing on the organizational and technical dimensions of cloud infrastructure at enterprise scale.
 
 **Primary Areas**:
-- **Platform Engineering & Internal Developer Platforms (IDPs)** — Cognitive load reduction, self-service infrastructure, developer experience optimization
-- **Omni-Cloud Architecture & Multi-Cloud Governance** — Cloud-agnostic design patterns, cross-provider orchestration, vendor neutrality strategies
-- **AI Infrastructure & MLOps** — Production ML/AI platforms, model deployment pipelines, GPU/accelerator orchestration
-- **Cloud-Native Systems** — Kubernetes ecosystems, container orchestration, service mesh architectures
-- **Infrastructure Automation & GitOps** — Declarative infrastructure, infrastructure-as-code, continuous reconciliation
+- **AI Infrastructure & MLOps**: production ML/AI platforms, model deployment pipelines, GPU and accelerator orchestration
+- **Platform Engineering & Internal Developer Platforms (IDPs)**: cognitive load reduction, self-service infrastructure, developer experience
+- **Omni-Cloud Architecture & Multi-Cloud Governance**: cloud-agnostic design patterns, cross-provider orchestration, vendor neutrality
+- **Cloud-Native Systems**: Kubernetes ecosystems, container orchestration, service mesh architectures
+- **Infrastructure Automation & GitOps**: declarative infrastructure, infrastructure as code, continuous reconciliation
 
 **Interdisciplinary Interests**:
 - Socio-technical systems in large-scale infrastructure organizations
@@ -46,7 +46,7 @@ My work bridges industry practice and academic inquiry in large-scale distribute
 ## Education
 
 **Executive Master of Business Administration (EMBA)**  
-Quantic School of Business and Technology | 2025–2026 (Expected Oct 2026)  
+Quantic School of Business and Technology | 2025–2026 (Completed Oct 2026)  
 *Focus*: Strategy, Leadership, Finance, Innovation Management
 
 **Master of Engineering (M.Eng) with Honors**  
@@ -62,15 +62,18 @@ PSUTI | 2011–2012
 
 ## Patents
 
-**Granted U.S. Patents** (3 patents in cloud automation and platform integration):
+**Granted patents**: five, from three patent families in cloud automation and platform integration (United States and European Patent Office; original applicant Ingram Micro Inc.).
 
-1. **[US 20180300115A1](https://patents.google.com/patent/US20180300115A1)** — Technologies for creating and distributing integration connectors in a cloud service brokerage system (Filed: Apr 2017, Published: Oct 2018, Assignee: Ingram Micro Inc.)
+1. **Technologies for creating and distributing integration connectors in a cloud service brokerage system**  
+   Grants: [US11748079B2](https://patents.google.com/patent/US11748079B2/en) (US, granted Sep 2023), [EP3610369B1](https://patents.google.com/patent/EP3610369B1/en) (EP, granted Nov 2023). Family first filed Apr 2017 ([US20180300115A1](https://patents.google.com/patent/US20180300115A1/en)).
 
-2. **[US 20180191718A1](https://patents.google.com/patent/US20180191718A1)** — Technologies for securely extending cloud service APIs in a cloud service marketplace (Filed: Dec 2016, Published: Jul 2018, Assignee: Ingram Micro Inc.)
+2. **Technologies for securely extending cloud service APIs in a cloud service marketplace**  
+   Grants: [US12206665B2](https://patents.google.com/patent/US12206665B2/en) (US, granted Jan 2025), [EP3563250B1](https://patents.google.com/patent/EP3563250B1/en) (EP, granted Nov 2021). Family first filed Dec 2016 ([US20180191718A1](https://patents.google.com/patent/US20180191718A1/en)).
 
-3. **[US 20190132410A1](https://patents.google.com/patent/US20190132410A1)** — System and method for integrating cloud applications into a cloud service broker platform using an automated, universal connector package (Filed: Oct 2017, Published: May 2019, Assignee: Ingram Micro Inc.)
+3. **System and method for integrating cloud applications into a cloud service broker platform using an automated, universal connector package**  
+   Grants: [US11019168B2](https://patents.google.com/patent/US11019168B2/en) (US, granted May 2021). Family first filed Oct 2017 ([US20190132410A1](https://patents.google.com/patent/US20190132410A1/en)).
 
-*Thematic Focus*: Platform extensibility, multi-vendor integration, automation frameworks — foundational concepts applicable to contemporary Internal Developer Platform (IDP) design and omni-cloud architectures.
+*Thematic focus*: platform extensibility, multi-vendor integration and automation frameworks. The same ideas sit under today's Internal Developer Platform (IDP) design and omni-cloud architectures.
 
 ---
 
@@ -78,7 +81,7 @@ PSUTI | 2011–2012
 
 ### Academic Publications
 
-**Roslyakov A.V., Grebeshkov A.U., Vanyashin S.V., Khaerov A.A.** (2012). *Multiservice Platforms of the Next Generation Networks. Volume 2: Foreign Manufacture Systems*. Samara: PSUTI Publishing. 344 pages. (Contributing author — technical analysis of international NGN platforms)
+**Roslyakov A.V., Grebeshkov A.U., Vanyashin S.V., Khaerov A.A.** (2012). *Multiservice Platforms of the Next Generation Networks. Volume 2: Foreign Manufacture Systems*. Samara: PSUTI Publishing. 344 pages. (Contributing author: technical analysis of international NGN platforms)
 
 **Roslyakov A.V., Kudryavceva E.N., Lysikov A.A., Khaerov A.A.** (2012). "The Next Generation Network Multiservice Platform Equipment Database." *Electronic Resources Industry Foundation «Science and Education»*, Registration Certificate No. 18650, Russian Federation.
 
@@ -111,7 +114,7 @@ PSUTI | 2011–2012
 
 ## Conference Presentations
 
-**Selected Talks** (14 presentations, 2019–2025):
+**Selected Talks** (19 talks, panels and workshops, 2019–2026):
 
 **HashiDays 2025 Singapore** | Leadership Track  
 "Anatomy of Self-Service Enterprise Infrastructure Platforms"  
@@ -140,30 +143,30 @@ PSUTI | 2011–2012
 
 ## Professional Experience
 
-**Director, Head of GTIS Cloud**  
+**Director, Head of GT Cloud & Platforms**  
 Prudential plc | Singapore | Dec 2019 – Present
 
-Leading omni-cloud infrastructure platforms (Microsoft Azure, Google Cloud Platform) serving 15,000+ employees across 12 Asia-Africa markets. GTIS (Group Technology & Innovation Solutions) Cloud encompasses global cloud operations, AI platforms, and developer experience.
+Leads cloud and AI infrastructure engineering for the group's markets across Asia and Africa: omni-cloud foundation (Microsoft Azure, Google Cloud Platform), AI platforms, the Internal Developer Platform and cloud operations, serving 15,000+ employees.
 
 *Key Initiatives*:
 
-- **Prudential Global AI Lab Foundation** (2024) — Technical architect for Singapore AI research hub in partnership with Google Cloud and Singapore MDDI, facilitating collaboration with NUS, SMU, Republic Polytechnic, Singapore Polytechnic.
+- **Prudential Global AI Lab Foundation** (2024): technical architect for the Singapore AI research hub in partnership with Google Cloud and Singapore MDDI, facilitating collaboration with NUS, SMU, Republic Polytechnic, Singapore Polytechnic.
 
-- **Enterprise IDP Transformation** — Architected unified Internal Developer Platform serving 12 markets using Backstage (Spotify), GitOps (ArgoCD, Terraform), infrastructure self-service portals.
+- **Enterprise IDP Transformation**: architected the unified Internal Developer Platform used across the group, built on Backstage (Spotify), GitOps (ArgoCD, Terraform) and infrastructure self-service portals.
 
-*Outcomes*: 99.85% platform availability, 15% infrastructure cost optimization, 12-country geographic reach, 15,000 users enabled.
+*Outcomes*: 99.85% platform availability, 15% infrastructure cost reduction, 15,000+ users across Asia and Africa.
 
 **Software Engineering Manager**  
 Chainstack (Acronis spin-off) | Singapore | Sep 2018 – Dec 2019
 
 Led infrastructure engineering for blockchain-as-a-service platform. Delivered omni-cloud blockchain infrastructure (GCP, AWS, Azure) from concept to production in 9 months.
 
-*Recognition*: Featured in Google Cloud customer case study (2019) — "Chainstack: Making blockchain work for enterprises and developers with Google Cloud" https://cloud.google.com/customers/chainstack
+*Recognition*: Featured in Google Cloud customer case study (2019): "Chainstack: Making blockchain work for enterprises and developers with Google Cloud" https://cloud.google.com/customers/chainstack
 
 **Software Engineering Unit Manager**  
 Ingram Micro Cloud (now CloudBlue) | Moscow, Russian Federation | Dec 2015 – Sep 2018
 
-Managed 35-engineer organization responsible for CloudBlue Connect platform. Generated 3 U.S. patents in cloud service automation.
+Managed a 35-engineer organization responsible for the CloudBlue Connect platform. The work produced three patent families in cloud service automation, granted in the US and Europe.
 
 *Press*: https://ir.ingrammicro.com/press-releases/detail/173/
 
@@ -171,16 +174,16 @@ Managed 35-engineer organization responsible for CloudBlue Connect platform. Gen
 
 ## Industry Advisory & Leadership
 
-**HashiCorp Customer Advisory Board (E-CAB)** — Singapore Representative | 2023–Present  
+**HashiCorp Customer Advisory Board (E-CAB)**, Singapore Representative | 2023–Present  
 Strategic advisor on product roadmap for Terraform, Vault, Consul at enterprise scale. Board composition includes senior leaders from Singapore government agencies (CSIT, HTX, DSTA) and Fortune 500 enterprises.
 
 **Google Cloud Innovators Program** | 2022–Present  
 Community leader and technical expert in GCP ecosystem. Profile: https://g.dev/khaerov
 
 **Professional Society Memberships**:
-- Singapore Computer Society (SCS) — Professional Member #33685 (2020–Present)
-- Python User Group Singapore — Voting Member (2019–Present)
-- IEEE Computer Society — Member #96513498 (2016–Present)
+- Singapore Computer Society (SCS): Professional Member #33685 (2020–Present)
+- Python User Group Singapore: Voting Member (2019–Present)
+- IEEE Computer Society: Member #96513498 (2016–Present)
 
 ---
 
@@ -197,7 +200,7 @@ Community leader and technical expert in GCP ecosystem. Profile: https://g.dev/k
 ## Open Source Contributions
 
 **Primary Maintainer**:  
-[**helm-gcs**](https://github.com/hayorov/helm-gcs) — Google Cloud Storage plugin for Helm chart repositories (285★, 72 forks, active maintenance)
+[**helm-gcs**](https://github.com/hayorov/helm-gcs): Google Cloud Storage plugin for Helm chart repositories (285★, 72 forks, active maintenance)
 
 **Community Contributions**:
 - **Terraform**: #418 global contributor ranking (OSSRank)
@@ -213,7 +216,7 @@ Community leader and technical expert in GCP ecosystem. Profile: https://g.dev/k
 ## Media Coverage
 
 **Prudential Global AI Lab Launch** (2024)  
-Press Release: "Prudential officially launches global AI Lab in Singapore" (Nov 19, 2024, Ministerial participation — Singapore MDDI)  
+Press Release: "Prudential officially launches global AI Lab in Singapore" (Nov 19, 2024, Ministerial participation, Singapore MDDI)  
 https://www.prudentialplc.com/en/newsroom/company-news/2024/prudential-officially-launches-global-ai-lab-in-singapore/
 
 **Chainstack – Google Cloud Case Study** (2019)  
@@ -248,4 +251,4 @@ https://ir.ingrammicro.com/press-releases/detail/173/
 
 ---
 
-*Last Updated: May 2026*
+*Last Updated: December 2026*

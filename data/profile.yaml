@@ -2,8 +2,8 @@
 # /llms.txt. Keep in sync with content/resume.md and content/academic.md.
 
 name: "Alex Khaerov"
-headline: "Technology Leader · Cloud Platforms · AI & Infrastructure"
-job_title: "Director, Head of GTIS Cloud"
+headline: "Technology Leader · Cloud & AI Infrastructure Engineering"
+job_title: "Director, Head of GT Cloud & Platforms"
 employer: "Prudential plc"
 employer_url: "https://www.prudential.com.sg/"
 location: "Singapore"
@@ -11,13 +11,12 @@ email: "alex@hayorov.me"
 website: "https://hayorov.me/"
 years_of_experience: "15+"
 summary: >-
-  Technology leader with 15+ years building cloud infrastructure, developer platforms,
-  and engineering organizations. Specialises in large-scale distributed systems,
-  cloud-native architectures, and AI-driven automation, with a focus on turning
-  platform engineering into a competitive advantage. Leads global teams, ships
-  self-service infrastructure platforms, and bridges technical execution and business
-  outcomes. Holder of 3 US patents in cloud integration, open-source maintainer,
-  guest lecturer, and regular speaker at international conferences.
+  Technology leader with 15+ years in infrastructure. Heads GT Cloud & Platforms at
+  Prudential plc in Singapore, focused on cloud and AI infrastructure engineering:
+  the multi-cloud foundation, the AI platforms on top of it and the developer
+  platform which teams use to ship. Leads global engineering teams and stays
+  hands-on. Patent holder in cloud service integration (US and Europe), Executive MBA,
+  open-source maintainer, guest lecturer and conference speaker.
 
 handles:
   github: "hayorov"
@@ -56,7 +55,7 @@ expertise:
   methodologies: ["SRE", "DevOps", "Platform Engineering", "FinOps", "Agile"]
 
 experience:
-  - title: "Director, Head of GTIS Cloud"
+  - title: "Director, Head of GT Cloud & Platforms"
     company: "Prudential plc"
     company_url: "https://www.prudential.com.sg/"
     location: "Singapore"
@@ -64,12 +63,12 @@ experience:
     end: null
     current: true
     summary: >-
-      Leads multi-cloud infrastructure (Azure, GCP), AI platforms, and developer
-      experience across 12 Asia-Africa markets; owns platform engineering, Internal
-      Developer Platforms, cloud governance and engineering culture at Fortune 500 scale.
+      Leads cloud and AI infrastructure engineering for the group's markets across
+      Asia and Africa: multi-cloud foundation (Azure, GCP), AI platforms, the Internal
+      Developer Platform, cloud governance and the engineering teams behind them.
     highlights:
       - "Technical architect of the Prudential Global AI Lab infrastructure (2024), in partnership with Google Cloud and Singapore MDDI"
-      - "Unified Internal Developer Platform (Backstage, ArgoCD, Terraform) serving 15,000+ employees in 12 markets"
+      - "Unified Internal Developer Platform (Backstage, ArgoCD, Terraform) serving 15,000+ employees across Asia and Africa"
       - "99.85% platform availability while reducing infrastructure cost by 15%"
       - "HashiCorp Customer Advisory Board (E-CAB) Singapore representative; Google Cloud Innovators member"
       - "Guest lecturer in platform engineering and cloud architecture"
@@ -96,7 +95,7 @@ experience:
     summary: >-
       Managed a ~35-engineer software development unit across three teams building the
       APS Connect / CloudBlue Connect platform (Python/Django/Flask, JS/Vue/Angular,
-      GCP/AWS); work in this role produced 3 US patents in cloud service automation.
+      GCP/AWS); work in this role produced three patent families in cloud service automation, granted in the US and Europe.
     highlights: []
   - title: "DevOps Manager & Senior Software Developer"
     company: "Parallels"
@@ -112,12 +111,12 @@ experience:
     highlights: []
 
 education:
-  - degree: "Master of Business Administration (MBA)"
+  - degree: "Executive Master of Business Administration (EMBA)"
     institution: "Quantic School of Business and Technology"
     country: "United States"
     start: 2025
     end: 2026
-    note: "Expected completion October 2026"
+    note: "Completed October 2026"
   - degree: "Master of Engineering (M.Eng) with Honors, Communication Networks and Systems"
     institution: "Volga State University of Telecommunications and Informatics (PSUTI)"
     country: "Russia"
@@ -137,25 +136,39 @@ certifications:
   - name: "Kubernetes Networking and Security using Calico (Certified Calico Operator: Level 1)"
     url: "https://courses.academy.tigera.io/certificates/39ae5d6f9dc748fd8946d8e7632bb00a"
 
+# Granted patents, newest first. All come from three patent families filed while at
+# Ingram Micro Cloud; `family` is the first published application of the family.
 patents:
-  - id: "US20180300115A1"
-    title: "Technologies for creating and distributing integration connectors in a cloud service brokerage system"
-    url: "https://patents.google.com/patent/US20180300115A1/en"
-    filed: "2017-04"
-    published: "2018-10"
-    assignee: "Ingram Micro Inc."
-  - id: "US20180191718A1"
+  - id: "US12206665B2"
+    office: "US"
     title: "Technologies for securely extending cloud service APIs in a cloud service marketplace"
-    url: "https://patents.google.com/patent/US20180191718A1/en"
-    filed: "2016-12"
-    published: "2018-07"
-    assignee: "Ingram Micro Inc."
-  - id: "US20190132410A1"
+    url: "https://patents.google.com/patent/US12206665B2/en"
+    granted: "2025-01-21"
+    family: "US20180191718A1"
+  - id: "EP3610369B1"
+    office: "EP"
+    title: "Technologies for creating and distributing integration connectors in a cloud service brokerage system"
+    url: "https://patents.google.com/patent/EP3610369B1/en"
+    granted: "2023-11-01"
+    family: "US20180300115A1"
+  - id: "US11748079B2"
+    office: "US"
+    title: "Technologies for creating and distributing integration connectors in a cloud service brokerage system"
+    url: "https://patents.google.com/patent/US11748079B2/en"
+    granted: "2023-09-05"
+    family: "US20180300115A1"
+  - id: "EP3563250B1"
+    office: "EP"
+    title: "Technologies for securely extending cloud service APIs in a cloud service marketplace"
+    url: "https://patents.google.com/patent/EP3563250B1/en"
+    granted: "2021-11-17"
+    family: "US20180191718A1"
+  - id: "US11019168B2"
+    office: "US"
     title: "System and method for integrating cloud applications into a cloud service broker platform using an automated, universal connector package"
-    url: "https://patents.google.com/patent/US20190132410A1/en"
-    filed: "2017-10"
-    published: "2019-05"
-    assignee: "Ingram Micro Inc."
+    url: "https://patents.google.com/patent/US11019168B2/en"
+    granted: "2021-05-25"
+    family: "US20190132410A1"
 
 advisory_and_memberships:
   - role: "Singapore Representative, HashiCorp Customer Advisory Board (E-CAB)"
