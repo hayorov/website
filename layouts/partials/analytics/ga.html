@@ -14,7 +14,7 @@
       function gtag(){dataLayer.push(arguments);}
       window.gtag = gtag;
       gtag('js', new Date());
-      gtag('config', '{{ site.Config.Services.GoogleAnalytics.ID }}');
+      gtag('config', '{{ site.Config.Services.GoogleAnalytics.ID }}', { allow_google_signals: false, allow_ad_personalization_signals: false });
     }
     events.forEach(function(e) { addEventListener(e, loadGA, {capture: true, once: true}); });
     setTimeout(loadGA, 5000);
