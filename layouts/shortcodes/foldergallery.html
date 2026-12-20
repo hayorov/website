@@ -31,11 +31,11 @@
                 {{ $sm := . }}{{ $sm2 := . }}{{ $lg := . }}{{ $lg2 := . }}
                 {{ if not (in (slice "svg" "svg+xml" "gif") .MediaType.SubType) }}
                     {{ $o := .Filter images.AutoOrient }}
-                    {{ $full = cond (gt $o.Width 2048) ($o.Resize "2048x webp q85") ($o.Process "webp q85") }}
-                    {{ $sm = cond (gt $o.Height 300) ($o.Resize "x300 webp q75") ($o.Process "webp q75") }}
-                    {{ $sm2 = cond (gt $o.Height 600) ($o.Resize "x600 webp q75") ($o.Process "webp q75") }}
-                    {{ $lg = cond (gt $o.Height 400) ($o.Resize "x400 webp q78") ($o.Process "webp q78") }}
-                    {{ $lg2 = cond (gt $o.Height 800) ($o.Resize "x800 webp q78") ($o.Process "webp q78") }}
+                    {{ $full = $o.Process (cond (gt $o.Width 2048) "resize 2048x webp q85" "webp q85") }}
+                    {{ $sm = $o.Process (cond (gt $o.Height 300) "resize x300 webp q75" "webp q75") }}
+                    {{ $sm2 = $o.Process (cond (gt $o.Height 600) "resize x600 webp q75" "webp q75") }}
+                    {{ $lg = $o.Process (cond (gt $o.Height 400) "resize x400 webp q78" "webp q78") }}
+                    {{ $lg2 = $o.Process (cond (gt $o.Height 800) "resize x800 webp q78" "webp q78") }}
                 {{ end }}
                 {{ $first := not ($.Page.Store.Get "firstImageDone") }}
                 {{ $.Page.Store.Set "firstImageDone" true }}
