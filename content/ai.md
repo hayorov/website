@@ -45,10 +45,10 @@ Three pages carry a dataset under the `data` key of their JSON twin. The data li
 
 ## Feeds and indexes
 
-- [`/feed.json`](/feed.json) — JSON Feed 1.1 with full HTML and plain-text content for every post
-- [`/index.xml`](/index.xml) — RSS 2.0 with full content
-- [`/sitemap.xml`](/sitemap.xml) — XML sitemap
-- [`/index.json`](/index.json) — the client-side search index (title, section, summary, plain text, permalink for every page)
+- [`/feed.json`](/feed.json): JSON Feed 1.1 with full HTML and plain-text content for every post
+- [`/index.xml`](/index.xml): RSS 2.0 with full content
+- [`/sitemap.xml`](/sitemap.xml): XML sitemap
+- [`/index.json`](/index.json): the client-side search index (title, section, summary, plain text, permalink for every page)
 
 ## Semantics in the HTML
 

@@ -29,7 +29,7 @@
       "@type": "Person",
       "@id": "{{ site.Home.Permalink | safeURL }}#person",
       "name": "{{ .Site.Params.Author.name | safeJS }}",
-      "jobTitle": "Director, Head of GTIS Cloud",
+      "jobTitle": {{ hugo.Data.profile.job_title }},
       {{ with .Site.Params.Author.bio }}"description": "{{ . | safeJS }}",{{ end }}
       {{ with $authorImage }}"image": "{{ .Permalink }}",{{ end }}
       "url": {{ site.Home.Permalink | safeURL }},
@@ -43,7 +43,7 @@
       ],
       "worksFor": {
         "@type": "Organization",
-        "name": "Prudential"
+        "name": {{ hugo.Data.profile.employer }}
       },
       "alumniOf": [
         {
