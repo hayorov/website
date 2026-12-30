@@ -1,7 +1,7 @@
 +++
 title = "About Me"
 date = "2021-07-03"
-description = "Alex Khaerov, Director, Head of GT Cloud & Platforms at Prudential plc, Singapore. 15+ years in infrastructure, focused on cloud and AI infrastructure engineering. Patent holder, Executive MBA, guest lecturer, speaker, open-source maintainer."
+description = "Alex Khaerov, Director, Head of Cloud & Platforms at Prudential plc, Singapore. 15+ years in infrastructure, focused on cloud and AI infrastructure engineering. Patent holder, Executive MBA, guest lecturer, speaker, open-source maintainer."
 dataset = "profile"
 +++
 

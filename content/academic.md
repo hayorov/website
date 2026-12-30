@@ -12,7 +12,7 @@ layout: "simple"
 ---
 
 **Alex Khaerov**  
-Director, Head of GT Cloud & Platforms  
+Director, Head of Cloud & Platforms  
 Prudential plc, Singapore
 
 📧 alex@hayorov.me · 🔗 [LinkedIn](https://linkedin.com/in/alexkhaerov) · 💻 [GitHub](https://github.com/hayorov)
@@ -50,7 +50,7 @@ Quantic School of Business and Technology | 2025–2026 (Completed Oct 2026)
 *Focus*: Strategy, Leadership, Finance, Innovation Management
 
 **Master of Engineering (M.Eng) with Honors**  
-Povolzhskiy State University of Telecommunications and Informatics (PSUTI) | 2006–2011  
+Volga State University of Telecommunications and Informatics (PSUTI) | 2006–2011  
 *Thesis*: Next Generation Networks (NGN) Platform Architecture  
 *Recognition*: Best Postgraduate Student Award (2011)
 
@@ -97,7 +97,7 @@ PSUTI | 2011–2012
 - **Khaerov, A.** (2024). "Part 1: IDPs – What Comes to Your Mind?" *Medium*. https://akhaerov.medium.com/part-1-idps-what-comes-to-your-mind-3127269b2a6e  
   *Conceptual framework for understanding platform engineering value propositions and IDP design patterns*
 
-- **Khaerov, A.** (2025). "What Fast-Food Order Screens Can Teach Us About Broken Observability" *Medium* (pending publication)  
+- **Khaerov, A.** (2025). "What Fast-Food Order Screens Can Teach Us About Broken Observability" *hayorov.me*. https://hayorov.me/posts/observability-fastfood-dashboard/  
   *User experience design patterns in observability platforms, drawing parallels from consumer technology*
 
 **Cloud Infrastructure & Security** (2019–2020):
@@ -143,18 +143,21 @@ PSUTI | 2011–2012
 
 ## Professional Experience
 
-**Director, Head of GT Cloud & Platforms**  
-Prudential plc | Singapore | Dec 2019 – Present
+**Director, Head of Cloud & Platforms**  
+Prudential plc | Singapore | Apr 2024 – Present
 
-Leads cloud and AI infrastructure engineering for the group's markets across Asia and Africa: omni-cloud foundation (Microsoft Azure, Google Cloud Platform), AI platforms, the Internal Developer Platform and cloud operations, serving 15,000+ employees.
+Leads cloud and AI infrastructure engineering for the group's markets across Asia and Africa: omni-cloud foundation (Microsoft Azure, Google Cloud Platform), AI platforms, the Internal Developer Platform and cloud operations.
 
 *Key Initiatives*:
 
-- **Prudential Global AI Lab Foundation** (2024): technical architect for the Singapore AI research hub in partnership with Google Cloud and Singapore MDDI, facilitating collaboration with NUS, SMU, Republic Polytechnic, Singapore Polytechnic.
+- **Prudential Global AI Lab Foundation** (2024): technical architect for the Singapore AI research hub launched with Google Cloud; partners include NUS, SMU, Republic Polytechnic and Singapore Polytechnic.
 
 - **Enterprise IDP Transformation**: architected the unified Internal Developer Platform used across the group, built on Backstage (Spotify), GitOps (ArgoCD, Terraform) and infrastructure self-service portals.
 
-*Outcomes*: 99.85% platform availability, 15% infrastructure cost reduction, 15,000+ users across Asia and Africa.
+**Assistant Director, Cloud Engineering**  
+Prudential plc | Singapore | Dec 2019 – Apr 2024
+
+Built the core cloud engineering capabilities on Azure and Google Cloud, with automation-first practices (Terraform, GitOps) and the early self-service tooling which grew into the Internal Developer Platform.
 
 **Software Engineering Manager**  
 Chainstack (Acronis spin-off) | Singapore | Sep 2018 – Dec 2019
@@ -174,9 +177,6 @@ Managed a 35-engineer organization responsible for the CloudBlue Connect platfor
 
 ## Industry Advisory & Leadership
 
-**HashiCorp Customer Advisory Board (E-CAB)**, Singapore Representative | 2023–Present  
-Strategic advisor on product roadmap for Terraform, Vault, Consul at enterprise scale. Board composition includes senior leaders from Singapore government agencies (CSIT, HTX, DSTA) and Fortune 500 enterprises.
-
 **Google Cloud Innovators Program** | 2022–Present  
 Community leader and technical expert in GCP ecosystem. Profile: https://g.dev/khaerov
 
@@ -189,10 +189,14 @@ Community leader and technical expert in GCP ecosystem. Profile: https://g.dev/k
 
 ## Certifications
 
-- Google Cloud Professional Cloud Architect (Valid: Mar 2023 – Mar 2025)
-- Google Cloud Professional Cloud Security Engineer (Valid: Jun 2023 – Jun 2025)
-- Google Cloud Associate Cloud Engineer (Valid: Sep 2022 – Sep 2025)
 - Certified Calico Operator: Level 1 (Tigera, No Expiration)
+
+**Previously held**
+
+- Google Cloud Professional Cloud Architect (2023–2025)
+- Google Cloud Professional Cloud Security Engineer (2023–2025)
+- Google Cloud Associate Cloud Engineer (2022–2025)
+- HashiCorp Certified: Terraform Associate (2021–2023)
 - Cisco Certified Network Associate (CCNA)
 
 ---
@@ -200,16 +204,15 @@ Community leader and technical expert in GCP ecosystem. Profile: https://g.dev/k
 ## Open Source Contributions
 
 **Primary Maintainer**:  
-[**helm-gcs**](https://github.com/hayorov/helm-gcs): Google Cloud Storage plugin for Helm chart repositories (285★, 72 forks, active maintenance)
+[**helm-gcs**](https://github.com/hayorov/helm-gcs): Google Cloud Storage plugin for Helm chart repositories (280+★, active maintenance)
 
 **Community Contributions**:
-- **Terraform**: #418 global contributor ranking (OSSRank)
+- **Terraform**: community contributions
 - **Kubernetes Documentation**: Corrections, examples, guides
 - **Microsoft Azure Documentation**: AKS, Terraform on Azure
 - **Chaos Mesh**: CNCF project contributions
 
 **GitHub Profile**: https://github.com/hayorov  
-**OSSRank**: #188,485 globally among all open-source contributors (66,809 points)
 
 ---
 

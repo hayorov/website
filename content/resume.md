@@ -1,7 +1,7 @@
 +++
 title = "Resume"
 showDate = false
-description = "Resume of Alex Khaerov, Director, Head of GT Cloud & Platforms at Prudential plc, Singapore. Experience, competencies, education, certifications and patents."
+description = "Resume of Alex Khaerov, Director, Head of Cloud & Platforms at Prudential plc, Singapore. Experience, competencies, education, certifications and patents."
 +++
 
 Technology leader with 15+ years in infrastructure. Today my focus is cloud and AI infrastructure engineering: multi-cloud foundations, AI platforms, and the developer platforms which make both usable for product teams.
@@ -18,12 +18,17 @@ I lead global engineering teams and stay close to the code. Patents granted in t
 
 ## 👔 Professional Experience
 
-- **Director, Head of GT Cloud & Platforms**
-  [Prudential plc](https://www.prudential.com.sg/), Singapore\
-   _Dec 2019 – Present_\
-   I lead cloud and AI infrastructure engineering for the group's markets across Asia and Africa: the multi-cloud foundation (Azure, GCP), AI platforms, the Internal Developer Platform and cloud governance, plus the engineering teams behind them.
-  I was technical architect of the Prudential Global AI Lab infrastructure (2024), built with Google Cloud and Singapore MDDI. The unified developer platform serves 15,000+ employees. Platform availability is 99.85%, and infrastructure cost went down by 15%.
-  Outside the day job: HashiCorp Customer Advisory Board (E-CAB) representative for Singapore, Google Cloud Innovators member, guest lecturer in platform engineering and cloud architecture.
+- **Director, Head of Cloud & Platforms**
+  [Prudential plc](https://www.prudentialplc.com/), Singapore\
+   _Apr 2024 – Present_\
+   I lead cloud and AI infrastructure engineering for the group's markets across Asia and Africa: the multi-cloud foundation (Azure, GCP), AI platforms, the Internal Developer Platform, FinOps and reliability, plus the engineering teams behind them.
+  I was technical architect of the Prudential Global AI Lab infrastructure (2024), launched with Google Cloud.
+  Outside the day job: Google Cloud Innovators member, guest lecturer in platform engineering and cloud architecture.
+
+- **Assistant Director, Cloud Engineering**
+  [Prudential plc](https://www.prudentialplc.com/), Singapore\
+   _Dec 2019 – Apr 2024_\
+   I built the core cloud engineering capabilities on Azure and Google Cloud, with automation-first practices (Terraform, GitOps) and the early self-service tooling which grew into the Internal Developer Platform.
 
 - **Software Engineering Manager**
   [Chainstack](https://chainstack.com) ([Acronis](https://acronis.com) spin-off), Singapore\
@@ -55,11 +60,14 @@ Volga State University of Telecommunications and Informatics, Russia.
 
 ## 🎖️ Professional Qualifications
 
-- [GCP Professional Cloud Architect](https://google.accredible.com/4db3ac85-6442-45d5-8cc7-e6087fbe98a1)
-- [GCP Professional Cloud Security Engineer](https://www.credential.net/b92ced5a-134b-4aa5-b216-53c74fd6027b)
-- [GCP Associate Cloud Engineer](https://www.credential.net/f0c6c335-ddcd-4e66-a657-88964970ffa9)
-- [HashiCorp Certified: Terraform Associate](https://www.credly.com/badges/16331cd7-3c14-41f9-afd0-717f5a216485)
 - [Kubernetes Networking and Security using Calico](https://courses.academy.tigera.io/certificates/39ae5d6f9dc748fd8946d8e7632bb00a)
+
+**Previously held**
+
+- [GCP Professional Cloud Architect](https://google.accredible.com/4db3ac85-6442-45d5-8cc7-e6087fbe98a1) (2023–2025)
+- [GCP Professional Cloud Security Engineer](https://www.credential.net/b92ced5a-134b-4aa5-b216-53c74fd6027b) (2023–2025)
+- [GCP Associate Cloud Engineer](https://www.credential.net/f0c6c335-ddcd-4e66-a657-88964970ffa9) (2022–2025)
+- [HashiCorp Certified: Terraform Associate](https://www.credly.com/badges/16331cd7-3c14-41f9-afd0-717f5a216485) (2021–2023)
 
 ## 📜 Patents
 

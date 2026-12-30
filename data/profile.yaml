@@ -3,15 +3,15 @@
 
 name: "Alex Khaerov"
 headline: "Technology Leader · Cloud & AI Infrastructure Engineering"
-job_title: "Director, Head of GT Cloud & Platforms"
+job_title: "Director, Head of Cloud & Platforms"
 employer: "Prudential plc"
-employer_url: "https://www.prudential.com.sg/"
+employer_url: "https://www.prudentialplc.com/"
 location: "Singapore"
 email: "alex@hayorov.me"
 website: "https://hayorov.me/"
 years_of_experience: "15+"
 summary: >-
-  Technology leader with 15+ years in infrastructure. Heads GT Cloud & Platforms at
+  Technology leader with 15+ years in infrastructure. Heads Cloud & Platforms at
   Prudential plc in Singapore, focused on cloud and AI infrastructure engineering:
   the multi-cloud foundation, the AI platforms on top of it and the developer
   platform which teams use to ship. Leads global engineering teams and stays
@@ -55,23 +55,34 @@ expertise:
   methodologies: ["SRE", "DevOps", "Platform Engineering", "FinOps", "Agile"]
 
 experience:
-  - title: "Director, Head of GT Cloud & Platforms"
+  - title: "Director, Head of Cloud & Platforms"
     company: "Prudential plc"
-    company_url: "https://www.prudential.com.sg/"
+    company_url: "https://www.prudentialplc.com/"
     location: "Singapore"
-    start: "2019-12"
+    start: "2024-04"
     end: null
     current: true
     summary: >-
       Leads cloud and AI infrastructure engineering for the group's markets across
       Asia and Africa: multi-cloud foundation (Azure, GCP), AI platforms, the Internal
-      Developer Platform, cloud governance and the engineering teams behind them.
+      Developer Platform, FinOps, reliability and the engineering teams behind them.
     highlights:
-      - "Technical architect of the Prudential Global AI Lab infrastructure (2024), in partnership with Google Cloud and Singapore MDDI"
-      - "Unified Internal Developer Platform (Backstage, ArgoCD, Terraform) serving 15,000+ employees across Asia and Africa"
-      - "99.85% platform availability while reducing infrastructure cost by 15%"
-      - "HashiCorp Customer Advisory Board (E-CAB) Singapore representative; Google Cloud Innovators member"
+      - "Technical architect of the Prudential Global AI Lab infrastructure (2024), launched with Google Cloud"
+      - "Unified Internal Developer Platform (Backstage, ArgoCD, Terraform) across Asia and Africa"
+      - "Google Cloud Innovators member"
       - "Guest lecturer in platform engineering and cloud architecture"
+  - title: "Assistant Director, Cloud Engineering"
+    company: "Prudential plc"
+    company_url: "https://www.prudentialplc.com/"
+    location: "Singapore"
+    start: "2019-12"
+    end: "2024-04"
+    current: false
+    summary: >-
+      Built the core cloud engineering capabilities on Azure and Google Cloud, with
+      automation-first practices (Terraform, GitOps) and the early self-service tooling
+      which grew into the Internal Developer Platform.
+    highlights: []
   - title: "Software Engineering Manager"
     company: "Chainstack (Acronis spin-off)"
     company_url: "https://chainstack.com"
@@ -125,16 +136,25 @@ education:
     note: "Thesis on Next Generation Networks (NGN) platform architecture; Best Postgraduate Student Award (2011)"
 
 certifications:
-  - name: "Google Cloud Professional Cloud Architect"
-    url: "https://google.accredible.com/4db3ac85-6442-45d5-8cc7-e6087fbe98a1"
-  - name: "Google Cloud Professional Cloud Security Engineer"
-    url: "https://www.credential.net/b92ced5a-134b-4aa5-b216-53c74fd6027b"
-  - name: "Google Cloud Associate Cloud Engineer"
-    url: "https://www.credential.net/f0c6c335-ddcd-4e66-a657-88964970ffa9"
-  - name: "HashiCorp Certified: Terraform Associate"
-    url: "https://www.credly.com/badges/16331cd7-3c14-41f9-afd0-717f5a216485"
   - name: "Kubernetes Networking and Security using Calico (Certified Calico Operator: Level 1)"
     url: "https://courses.academy.tigera.io/certificates/39ae5d6f9dc748fd8946d8e7632bb00a"
+    status: "current"
+  - name: "Google Cloud Professional Cloud Architect"
+    url: "https://google.accredible.com/4db3ac85-6442-45d5-8cc7-e6087fbe98a1"
+    status: "previously held"
+    valid: "2023–2025"
+  - name: "Google Cloud Professional Cloud Security Engineer"
+    url: "https://www.credential.net/b92ced5a-134b-4aa5-b216-53c74fd6027b"
+    status: "previously held"
+    valid: "2023–2025"
+  - name: "Google Cloud Associate Cloud Engineer"
+    url: "https://www.credential.net/f0c6c335-ddcd-4e66-a657-88964970ffa9"
+    status: "previously held"
+    valid: "2022–2025"
+  - name: "HashiCorp Certified: Terraform Associate"
+    url: "https://www.credly.com/badges/16331cd7-3c14-41f9-afd0-717f5a216485"
+    status: "previously held"
+    valid: "2021–2023"
 
 # Granted patents, newest first. All come from three patent families filed while at
 # Ingram Micro Cloud; `family` is the first published application of the family.
@@ -171,8 +191,6 @@ patents:
     family: "US20190132410A1"
 
 advisory_and_memberships:
-  - role: "Singapore Representative, HashiCorp Customer Advisory Board (E-CAB)"
-    since: 2023
   - role: "Member, Google Cloud Innovators Program"
     since: 2022
   - role: "Professional Member, Singapore Computer Society (SCS)"
