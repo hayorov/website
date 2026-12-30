@@ -76,6 +76,7 @@ Granted patents from three patent families in cloud service integration (Ingram 
 - US12206665B2 (US, granted 2025): [Technologies for securely extending cloud service APIs in a cloud service marketplace](https://patents.google.com/patent/US12206665B2/en)
 - EP3610369B1 (EP, granted 2023): [Technologies for creating and distributing integration connectors in a cloud service brokerage system](https://patents.google.com/patent/EP3610369B1/en)
 - US11748079B2 (US, granted 2023): [Technologies for creating and distributing integration connectors in a cloud service brokerage system](https://patents.google.com/patent/US11748079B2/en)
+- EP3704834B1 (EP, granted 2023): [Integrating cloud applications into a cloud service broker platform using an automated, universal connector package](https://patents.google.com/patent/EP3704834B1/en)
 - EP3563250B1 (EP, granted 2021): [Technologies for securely extending cloud service APIs in a cloud service marketplace](https://patents.google.com/patent/EP3563250B1/en)
 - US11019168B2 (US, granted 2021): [System and method for integrating cloud applications into a cloud service broker platform using an automated, universal connector package](https://patents.google.com/patent/US11019168B2/en)
 

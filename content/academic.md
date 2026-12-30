@@ -62,7 +62,7 @@ PSUTI | 2011–2012
 
 ## Patents
 
-**Granted patents**: five, from three patent families in cloud automation and platform integration (United States and European Patent Office; original applicant Ingram Micro Inc.).
+**Granted patents**: six, from three patent families in cloud automation and platform integration (United States and European Patent Office; original applicant Ingram Micro Inc.).
 
 1. **Technologies for creating and distributing integration connectors in a cloud service brokerage system**  
    Grants: [US11748079B2](https://patents.google.com/patent/US11748079B2/en) (US, granted Sep 2023), [EP3610369B1](https://patents.google.com/patent/EP3610369B1/en) (EP, granted Nov 2023). Family first filed Apr 2017 ([US20180300115A1](https://patents.google.com/patent/US20180300115A1/en)).
@@ -71,7 +71,7 @@ PSUTI | 2011–2012
    Grants: [US12206665B2](https://patents.google.com/patent/US12206665B2/en) (US, granted Jan 2025), [EP3563250B1](https://patents.google.com/patent/EP3563250B1/en) (EP, granted Nov 2021). Family first filed Dec 2016 ([US20180191718A1](https://patents.google.com/patent/US20180191718A1/en)).
 
 3. **System and method for integrating cloud applications into a cloud service broker platform using an automated, universal connector package**  
-   Grants: [US11019168B2](https://patents.google.com/patent/US11019168B2/en) (US, granted May 2021). Family first filed Oct 2017 ([US20190132410A1](https://patents.google.com/patent/US20190132410A1/en)).
+   Grants: [US11019168B2](https://patents.google.com/patent/US11019168B2/en) (US, granted May 2021), [EP3704834B1](https://patents.google.com/patent/EP3704834B1/en) (EP, granted Jul 2023). Family first filed Oct 2017 ([US20190132410A1](https://patents.google.com/patent/US20190132410A1/en)).
 
 *Thematic focus*: platform extensibility, multi-vendor integration and automation frameworks. The same ideas sit under today's Internal Developer Platform (IDP) design and omni-cloud architectures.
 
